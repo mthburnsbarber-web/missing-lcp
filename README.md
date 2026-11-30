@@ -3,7 +3,7 @@
 Find pages where Chrome records no Largest Contentful Paint, and see which first-screen elements it skipped and why.
 
 ```
-$ npx missing-lcp file://$PWD/test/fixtures/offscreen-intro.html --no-throttle
+$ npx github:mthburnsbarber-web/missing-lcp file://$PWD/test/fixtures/offscreen-intro.html --no-throttle
 
 file:///…/test/fixtures/offscreen-intro.html
   NO LCP. First contentful paint at 0.07 s, but nothing on the first screen qualified.
@@ -44,7 +44,7 @@ LCP. Making the dock deal in where it sits (scale and tilt instead of sliding fr
 Needs Node 18 or newer and Playwright's Chromium (`npx playwright install chromium`).
 
 ```bash
-npx missing-lcp https://example.com/ https://example.com/pricing
+npx github:mthburnsbarber-web/missing-lcp https://example.com/ https://example.com/pricing
 ```
 
 | Option | What it does |
@@ -57,7 +57,7 @@ npx missing-lcp https://example.com/ https://example.com/pricing
 The exit code is 1 when any URL records no LCP, so it can gate a deploy:
 
 ```bash
-npx missing-lcp https://staging.example.com/ || exit 1
+npx github:mthburnsbarber-web/missing-lcp https://staging.example.com/ || exit 1
 ```
 
 Reason codes in `--json`: `fills-viewport`, `offscreen-at-first-paint`, `transparent-at-first-paint`, `clipped`,
